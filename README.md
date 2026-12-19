@@ -15,7 +15,7 @@
 - 🌱 I am passionate about **Cloud Computing, DevOps, and Infrastructure as Code (Terraform)**.
 - 🐧 Daily Linux user (**Fedora**), proficient with command line, permissions, Bash scripting, and real-world troubleshooting practice on **SadServers**.
 - ☁️ Certified in **AWS Cloud Practitioner Essentials** with hands-on experience in EC2, S3, IAM, and expanding into Terraform & GitHub Actions.
-- 🔭 Core focus: CI/CD automation, containerization, cloud infrastructure, and observability.
+- 🔭 Core focus: CI/CD automation, containerization, cloud infrastructure, and observability
 
 ---
 
