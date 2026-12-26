@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="image_c1089558.jpg" width="150" height="150" alt="Hemakanth Reddy" style="border-radius: 50%;"/>
+  <img src="image_c1089558.jpg" width="150" height="150" alt="Hemakanth Reddy" style="border-radius: 50%;"/
   <h1>Hi there, I'm Hemakanth Reddy 👋</h1>
   <h3>Cloud Support Associate & DevOps Enthusiast</h3>
   
