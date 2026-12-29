@@ -1,13 +1,11 @@
-<div align="center">
-  <img src="image_c1089558.jpg" width="150" height="150" alt="Hemakanth Reddy" style="border-radius: 50%;"/>
-  <h1>Hi there, I'm Hemakanth Reddy 👋</h1>
-  <h3>Cloud Support Associate & DevOps Enthusiast</h3>
-  
-  <p>
-    <a href="https://www.linkedin.com/in/hemakanth-reddy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://hemakanthreddy.github.io/hemakanth.github.io/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
-  </p>
-</div>
+<p align="center">
+  <img src="./profile-banner.jpg" width="100%" alt="Hemakanth Reddy - Cloud Support Associate and DevOps Enthusiast"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hemakanth-reddy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://hemakanthreddy.github.io/hemakanth.github.io/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
+</p>
 
 ---
 
