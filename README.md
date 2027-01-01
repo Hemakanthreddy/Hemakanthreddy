@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi there, I'm HemakanthReddy 👋</h1>
+  <h1>Hi there, I'm Hemakanth Reddy 👋</h1>
   <h3>Cloud Support Associate & DevOps Enthusiast</h3>
   
   <p>
